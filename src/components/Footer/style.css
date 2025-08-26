@@ -1,0 +1,8 @@
+p {
+    font-size: larger;
+}
+
+p:hover {
+    background-image: url(C:\Users\gustavo.fischer1\Desktop\GitRepos\exemplo-react-jp-2025\src\assets\esqueleto-capoeira.gif);
+    background-size: 50px;
+}
